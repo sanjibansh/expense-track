@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__supabase__list_tables"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "chrome-devtools",
+    "supabase"
+  ]
+}
